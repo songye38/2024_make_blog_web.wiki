@@ -16,6 +16,11 @@
 - **feature/2-2:** 프로젝트 세팅
 - **feature/2-3:** 컴포넌트 구현
 - **feature/user_authenticate:** firebase를 이용한 로그인 / 회원가입 구현
+- **feature/board_CR:** 게시판 Create, Read
+- **feature/board_UD:** 게시판 Update, Delete
+- **feature/dark_mode:** 다크모드 구현
+- **feature/comment:** 댓글 기능 구현
+- **feature/deploy:** 관련
 
 
 ## 최신 업데이트

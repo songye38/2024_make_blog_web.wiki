@@ -11,10 +11,11 @@
 - **기능 3:** Context API를 이용한 다크모드 구현
 - **기능 4:** 각 게시글에 댓글 달기 기능
 
-## 문서
+## 브랜치 
 
-- [사용자 가이드](/wiki/UserGuide): 프로젝트 사용법에 대한 자세한 안내서.
-- [개발자 문서](/wiki/DeveloperDocs): 코드 구조, API 문서 등의 정보.
+- **feature/2-2:** 프로젝트 세팅
+- **feature/2-3:** 컴포넌트 구현
+- **feature/user_authenticate:** firebase를 이용한 로그인 / 회원가입 구현
 
 
 ## 최신 업데이트
